@@ -1,0 +1,38 @@
+{
+  "judgments": {
+    "filing-deadline": {
+      "current-circular": 3,
+      "related-guide": 1,
+      "old-circular": 0
+    },
+    "scope-exception": {
+      "exception-clause": 3
+    },
+    "reporting-format": {
+      "format-annex": 3
+    }
+  },
+  "baseline": {
+    "filing-deadline": [
+      "old-circular",
+      "related-guide"
+    ],
+    "scope-exception": [
+      "exception-clause"
+    ],
+    "reporting-format": []
+  },
+  "candidate": {
+    "filing-deadline": [
+      "current-circular",
+      "related-guide"
+    ],
+    "scope-exception": [
+      "old-circular",
+      "exception-clause"
+    ],
+    "reporting-format": [
+      "format-annex"
+    ]
+  }
+}
