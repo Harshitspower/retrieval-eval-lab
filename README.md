@@ -24,3 +24,5 @@ In the fictional example, the candidate finds the current circular and the repor
 The evaluator scores the same query set on both sides and gives each query equal weight. Unjudged documents receive grade zero, which can understate quality when the labels are incomplete. The included rankings and judgments are synthetic. Measuring a deployed RAG system requires held-out questions, independently reviewed labels and recorded retrieval outputs.
 
 Python 3.11+ and the standard library. [Harshit's engineering portfolio](https://github.com/Harshitspower)
+
+[View the verified CLI example and its output](docs/example-output.md).

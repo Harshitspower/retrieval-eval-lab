@@ -52,8 +52,12 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("case", type=Path)
     parser.add_argument("--k", type=int, default=3)
+    parser.add_argument("--fail-on-regression", action="store_true", help="Exit 1 if any query loses nDCG")
     args = parser.parse_args()
     try:
-        print(json.dumps(compare(json.loads(args.case.read_text(encoding="utf-8")), args.k), indent=2))
+        report = compare(json.loads(args.case.read_text(encoding="utf-8")), args.k)
+        print(json.dumps(report, indent=2))
+        if args.fail_on_regression and report["regressions"]:
+            raise SystemExit(1)
     except (ValueError, KeyError, OSError, TypeError) as exc:
         parser.exit(2, f"Invalid evaluation case: {exc}\n")
